@@ -1,7 +1,7 @@
 .dashboard {
     min-height: calc(100vh - 80px);
-    background: linear-gradient(135deg, #FFFFFF 0%, #E0F6FF 100%);
-    padding: 40px 20px;
+    background: radial-gradient(circle at center, hsl(230, 25%, 15%), var(--bg-dark));
+    padding: 60px 24px;
 }
 
 .container {
@@ -12,7 +12,7 @@
 .dashboard-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    gap: 32px;
 }
 
 @media (max-width: 1024px) {
@@ -20,3 +20,4 @@
         grid-template-columns: 1fr;
     }
 }
+
